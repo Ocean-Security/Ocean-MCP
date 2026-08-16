@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ocean": {
+      "type": "http",
+      "url": "https://api.ocean.security/mcp",
+      "oauth_resource": "https://api.ocean.security/mcp"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "ocean-security",
+  "version": "0.1.0",
+  "description": "Ocean Security MCP server: query threats, phishing reports, allow/deny entries, and the decision center.",
+  "author": {
+    "name": "Ocean Security",
+    "url": "https://ocean.security"
+  },
+  "homepage": "https://ocean.security",
+  "repository": "https://github.com/Ocean-Security/Ocean-MCP",
+  "keywords": ["security", "email-security", "threats", "phishing"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Ocean Security",
+    "shortDescription": "Threat and phishing data from Ocean Security",
+    "longDescription": "Connects to Ocean's hosted MCP server at https://api.ocean.security/mcp for read access to detected threats, user phishing reports, allow/deny lists, and Decision Center queries. Authenticates over OAuth 2.1 or an Ocean API key.",
+    "developerName": "Ocean Security",
+    "category": "Security",
+    "capabilities": ["Read"],
+    "websiteURL": "https://ocean.security",
+    "privacyPolicyURL": "https://app.ocean.security/privacy-policy.html",
+    "termsOfServiceURL": "https://app.ocean.security/terms-of-use.html",
+    "defaultPrompt": [
+      "Use Ocean Security to summarize the threats detected in the last 24 hours.",
+      "Use Ocean Security to list open user phishing reports."
+    ],
+    "brandColor": "#002231",
+    "composerIcon": "./assets/ocean-mark.svg",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png",
+    "screenshots": []
+  }
+}
